@@ -1,0 +1,9 @@
+id,name,department,salary,remote,joined_on,notes
+1,Alice Chen,Engineering,128000,true,2023-01-15,Founding engineer
+2,Bob Smith,"Sales, EMEA",95000,false,2022-11-03,"Quoted ""comma"" note"
+3,Chloé Martin,Engineering,141500,true,2021-06-01,
+4,Diego Alvarez,Customer Success,87000,false,2024-02-20,Handles escalations
+5,Eve Okafor,Engineering,133750,true,2020-09-14,Database internals
+6,Frank Liu,Finance,99000,false,2023-07-01,Loves spreadsheets
+7,Grace Kim,Engineering,152000,true,2019-04-22,Team lead
+8,Hugo Silva,Sales,91000,true,2024-01-08,Remote from Lisbon

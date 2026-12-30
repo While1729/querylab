@@ -1,0 +1,5 @@
+[
+  { "name": "sql.js", "language": "JavaScript", "stars": 13300, "license": "MIT", "archived": false },
+  { "name": "duckdb-wasm", "language": "TypeScript", "stars": 2100, "license": "MIT", "archived": false },
+  { "name": "pglite", "language": "TypeScript", "stars": 5200, "license": "Apache-2.0", "archived": false }
+]

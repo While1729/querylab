@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="QueryLab">
+  <defs>
+    <linearGradient id="ql-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#174534" />
+      <stop offset="1" stop-color="#071812" />
+    </linearGradient>
+    <linearGradient id="ql-ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f9c36a" />
+      <stop offset="1" stop-color="#ec9a2f" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#ql-bg)" />
+  <rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="rgba(255,255,255,0.14)" stroke-width="1.5" />
+  <path d="M16 21h23M16 31h14M16 41h9" stroke="#a4e8ca" stroke-width="5" stroke-linecap="round" />
+  <circle cx="42" cy="37" r="9.5" fill="none" stroke="url(#ql-ring)" stroke-width="4.6" />
+  <path d="M49.4 44.4 56 51" stroke="#f6b454" stroke-width="4.8" stroke-linecap="round" />
+</svg>
