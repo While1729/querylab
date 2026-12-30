@@ -3,7 +3,7 @@
 **查询敏感数据，一个字节都不用上传。**
 
 [![CI](https://github.com/While1729/querylab/actions/workflows/ci.yml/badge.svg)](https://github.com/While1729/querylab/actions/workflows/ci.yml) · [MIT License](LICENSE)
-[English README](README.md)
+[在线体验](https://while1729.github.io/querylab/) · [English README](README.md) · [GitHub 仓库](https://github.com/While1729/querylab)
 
 QueryLab 是一个纯浏览器端的 SQL 工作台 + 图表画板：把 `.csv` / `.tsv` / `.json` / `.ndjson` / `.sqlite` 文件拖进网页，就能用真正的 SQLite SQL 查询、画柱状/折线/散点/饼图、导出 CSV / JSON / Markdown。**没有后端、没有账号、没有统计脚本、运行时不访问任何第三方 CDN**——打包出来就是一个纯静态文件夹，可以直接扔到 GitHub Pages 免费给全世界用。
 

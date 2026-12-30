@@ -11,6 +11,7 @@ Drop in a private spreadsheet, a production export, or a SQLite dump, write real
 ![Runtime: 100% browser-side](https://img.shields.io/badge/runtime-100%25%20browser--side-0f766e)
 ![Zero uploads](https://img.shields.io/badge/data%20uploads-zero-f59e0b)
 ![Deploy: GitHub Pages ready](https://img.shields.io/badge/deploy-GitHub%20Pages%20ready-0f766e)
+[Try the live demo](https://while1729.github.io/querylab/) · [简体中文](README_zh.md) · [GitHub](https://github.com/While1729/querylab)
 
 ![QueryLab landing page](docs/screenshots/landing.png)
 
